@@ -1,7 +1,10 @@
+from storage import list_tasks
+
+
 def main():
-    tasks = ["buy milk", "write tests"]
-    for task in tasks:
-        print(f"- {task}")
+    for task in list_tasks():
+        mark = "x" if task["done"] else " "
+        print(f"[{mark}] {task['title']}")
 
 
 if __name__ == "__main__":
