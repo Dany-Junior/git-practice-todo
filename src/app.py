@@ -1,10 +1,9 @@
 from storage import list_tasks
+from utils import render_tasks
 
 
 def main():
-    for task in list_tasks():
-        mark = "x" if task["done"] else " "
-        print(f"[{mark}] {task['title']}")
+    print(render_tasks(list_tasks()))
 
 
 if __name__ == "__main__":
