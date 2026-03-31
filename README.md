@@ -8,3 +8,9 @@ Small training repository for practicing Git commands on a realistic but simple 
 - compare revisions
 - practice staging and undo
 - work with branches and tags
+
+## Layout
+
+- src/ contains the small CLI implementation
+- tests/ contains simple checks for training diffs
+- data/ is reserved for sample data files
