@@ -14,3 +14,7 @@ Small training repository for practicing Git commands on a realistic but simple 
 - src/ contains the small CLI implementation
 - tests/ contains simple checks for training diffs
 - data/ is reserved for sample data files
+
+## Usage
+
+Run the app from src/ and inspect the output changes across commits.
