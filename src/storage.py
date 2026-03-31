@@ -10,3 +10,7 @@ def list_tasks():
 
 def count_done_tasks(tasks):
     return sum(1 for task in tasks if task["done"])
+
+
+def count_open_tasks(tasks):
+    return sum(1 for task in tasks if not task["done"])
